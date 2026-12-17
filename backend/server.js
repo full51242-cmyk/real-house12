@@ -18,7 +18,7 @@ const designGeneratorRoutes = require('./routes/designGenerator');
 const app = express();
 
 // Middleware
-const allowedOrigins = (process.env.ALLOWED_ORIGINS || 'https://real-house12.vercel.app,https://full51242-cmyk.github.io')
+const allowedOrigins = (process.env.ALLOWED_ORIGINS || 'https://real-house12-bk7v.vercel.app,https://real-house12.vercel.app,https://full51242-cmyk.github.io,http://localhost:5173,http://127.0.0.1:5173,http://127.0.0.1:4173')
   .split(',')
   .map((origin) => origin.trim())
   .filter(Boolean);
